@@ -93,4 +93,4 @@ Guy Marshall
 
 Email: {firstname}.{lastname}@postgrad.manchester.ac.uk
 
-A Word copy of this document is available [here]{https://github.com/test-trace-isolate-interviews/public-recruitment/raw/main/Participant%20Information%20Sheet_Public.docx}
+A Word copy of this document is available [here](https://github.com/test-trace-isolate-interviews/public-recruitment/raw/main/Participant%20Information%20Sheet_Public.docx)
