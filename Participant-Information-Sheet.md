@@ -78,7 +78,7 @@ Dr. Elizabeth Fearon
 
 Email: {firstname}.{lastname}@lshtm.ac.uk
 
-Dr. Caroline Jay
+Prof. Caroline Jay
 
 Email: {firstname}.{lastname}@manchester.ac.uk
 Tel.: +44 (0) 161 275 0677
