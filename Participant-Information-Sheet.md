@@ -95,4 +95,4 @@ Email: {firstname}.{lastname}@postgrad.manchester.ac.uk
 
 A MS Word duplicate of this document is available [here](https://github.com/test-trace-isolate-interviews/public-recruitment/raw/main/Participant%20Information%20Sheet_Public.docx). 
 
-**If you would like to take part, please complete [the interview booking form]{https://doodle.com/mm/guymarshall1/covid19-ppie}**
+**If you would like to take part, please complete [the interview booking form](https://doodle.com/mm/guymarshall1/covid19-ppie)**
