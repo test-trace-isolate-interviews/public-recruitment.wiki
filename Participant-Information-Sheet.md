@@ -1,7 +1,7 @@
 ## Exploring the modelling of Test, Trace and Isolate processes in the UK
 
 ### Introduction
-We would like to invite you to take part in a research study. Joining the study is entirely up to you.  Before you decide, you need to understand why the research is being done and what it would involve. One of our team will go through this information sheet with you, and answer any questions you may have.  Ask questions if anything you read is not clear or you would like more information. Please feel free to talk to others about the study if you wish. Take time to decide whether or not to take part.  
+*We would like to invite you to take part in a research study. Joining the study is entirely up to you.  Before you decide, you need to understand why the research is being done and what it would involve. One of our team will go through this information sheet with you, and answer any questions you may have.  Ask questions if anything you read is not clear or you would like more information. Please feel free to talk to others about the study if you wish. Take time to decide whether or not to take part. *
 
 ### What is the purpose of the study? 
 The London School of Hygiene and Tropical Medicine (LSHTM) are conducting research about the Test, Trace and Isolate (TTI) processes for the control of COVID-19. To help policy-makers decide which strategies might be most effective in control of COVID-19, modelling has been used to explore different options about how testing, tracing and isolation work, for instance the length of the isolation period, or different approaches to testing contacts of confirmed cases. The purpose of this interview study is to test how well the model reflects what really happens in daily life with testing, tracing and isolation. 
@@ -45,22 +45,24 @@ Yes.  You can withdraw from the study at any time. After the interview, withdraw
 ### What will happen to information collected about me? 
 We will need to use notes taken during the interview for this research project. We will also collect anonymised, demographic data about you (gender, age, ethnicity). All information collected about you will be kept private.  Only the study staff and authorities who check that the study is being carried out properly will be allowed to look at information about you. We will keep all information about you safe and secure.  
 
-Data may be shared with other research members of the TTI project, UK government scientific advisory channels including SAGE and its sub-committee (SPI-M and SPI-B) and working groups, as well as other policy and public health bodies engaged in the pandemic response (PHE, JBC), and made publicly available online, but this will be anonymised. This means that you cannot be recognised and your data will have a code number instead. We will also share project findings publicly in social media, and with the wider research community through academic publications.
+Notes summarising the comments from your interview and your non-identifiable demographic data may be shared with other members of the TTI research project. 
+
+At the end of the project, we will make the interview notes and your non-identifiable demographic information publicly available via an online data repository, but this will be anonymised. This means that you cannot be recognised and your data will have a code number instead. There will not be a way to link your interview notes to identifiable information about you. 
 
 Your personal details, meaning your signed, consent form will be kept in a different safe place to the other study information and will be kept for 20 years in line with the MRC’s requirements for population health research.
 
-At the end of the project, the study data will be archived at the London School of Hygiene and Tropical Medicine. Your personal information will not be included and there is no way that you can be identified.
+At the end of the project, the study data will also be archived at the London School of Hygiene and Tropical Medicine for 20 years. Your personal information will not be included and there is no way that you can be identified.
+
 
 ### Where can you find out more about how your information is used?
 You can find out more about how we use your information
 * At https://www.lshtm.ac.uk/files/research-participant-privacy-notice.pdf 
 * by asking one of the research team
 * by sending an email to DPO@lshtm.ac.uk 
-* <for UK studies> at https://www.hra.nhs.uk/information-about-patients/ 
 
 
 ### What will happen to the results of this study? 
-The study results will be published in an academic journal so that other doctors and researchers can learn from them. Your personal information will not be included in the study report and there is no way that you can be identified from it. 
+Findings from this study may be shared with UK government scientific advisory channels including the UK government’s scientific advisory group for Emergencies (SAGE) and its sub-committee (SPI-M and SPI-B) and working groups, as well as other policy and public health bodies engaged in the pandemic response (Public Health England, Joint Biosecurity Centre). We will also share project findings publicly in social media, and with the wider research community through academic publications so that other researchers can learn from them. Your personal information will not be included in the study reports and there is no way that it will be possible to identify you personally. 
 
 ### Who is organising and funding this study? 
 London School of Hygiene & Tropical Medicine is the sponsor for the research and they have full responsibility for the project including the collection, storage and analysis of your data, and will act as the Data Controller for the study.  This means that we are responsible for looking after your information and using it properly.
