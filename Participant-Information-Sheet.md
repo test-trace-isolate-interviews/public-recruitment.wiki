@@ -1,7 +1,7 @@
 ## Exploring the modelling of Test, Trace and Isolate processes in the UK
 
 ### Introduction
-*We would like to invite you to take part in a research study. Joining the study is entirely up to you.  Before you decide, you need to understand why the research is being done and what it would involve. One of our team will go through this information sheet with you, and answer any questions you may have.  Ask questions if anything you read is not clear or you would like more information. Please feel free to talk to others about the study if you wish. Take time to decide whether or not to take part. *
+*We would like to invite you to take part in a research study. Joining the study is entirely up to you.  Before you decide, you need to understand why the research is being done and what it would involve. One of our team will go through this information sheet with you, and answer any questions you may have.  Ask questions if anything you read is not clear or you would like more information. Please feel free to talk to others about the study if you wish. Take time to decide whether or not to take part.*
 
 ### What is the purpose of the study? 
 The London School of Hygiene and Tropical Medicine (LSHTM) are conducting research about the Test, Trace and Isolate (TTI) processes for the control of COVID-19. To help policy-makers decide which strategies might be most effective in control of COVID-19, modelling has been used to explore different options about how testing, tracing and isolation work, for instance the length of the isolation period, or different approaches to testing contacts of confirmed cases. The purpose of this interview study is to test how well the model reflects what really happens in daily life with testing, tracing and isolation. 
