@@ -10,7 +10,7 @@ The London School of Hygiene and Tropical Medicine (LSHTM) are conducting resear
 You have been invited to take part because as a member of the public, you have been asked to engage with different aspects of the TTI system (eg taking a COVID-19 test if you have symptoms, isolating if a contact, regular testing for work or for a household member at school) over the last year. You can share with us your views about TTI and help us: (1) identify what needs to be considered for improving TTI and (2) improve how the model works.
 
 ### Do I have to take part?
-No.  It is up to you to decide to take part or now.  If you don’t want to take part, that’s ok.  
+No.  It is up to you to decide to take part or not.  If you don’t want to take part, that’s ok.  
 
 We will discuss the study together and send you a copy of this information sheet via email, if you decide to take part in an interview.  If you agree to take part, we will then ask you to sign a consent form.  
 
